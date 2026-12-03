@@ -1,0 +1,76 @@
+# Seedance Prompt Skill
+
+面向 **Seedance（即梦）** 视频生成模型的 Antigravity Skill，用于高效生成、优化与拆解高质量视频提示词（文生视频、图生视频、首尾帧、`@` 全能多模态参考及多镜头分镜脚本）。
+
+## 目录结构
+
+```text
+seedance-prompt-skill/
+├── .gitignore
+├── plugin.json
+├── README.md
+└── skills/
+    └── seedance-prompt/
+        ├── SKILL.md                        # 核心触发与工作流指令
+        ├── references/                     # 按需加载的参考手册
+        │   ├── camera-and-lighting.md      # 景别、运镜与光影色调词库
+        │   ├── omni-reference.md           # @图片/@视频/@音频 全能参考与首尾帧写法
+        │   └── pitfalls.md                 # 防崩坏约束词、废片雷区与复盘表
+        ├── examples/                       # 按题材沉淀的高出片率范例
+        │   ├── ecommerce.md                # 电商产品展示
+        │   ├── narrative-short.md          # 叙事短片与多镜头分镜
+        │   └── motion-transfer.md          # 运镜与动作复刻
+        └── scripts/
+            └── .gitkeep                    # 预留脚本目录（如分镜导出/API 对接）
+```
+
+## 本地挂载到 Antigravity
+
+建议通过 `~/.gemini/config/skills.json` 注册，无需复制文件，修改仓库后在新会话直接生效：
+
+```json
+{
+  "entries": [
+    {
+      "path": "~/AIGC/seedance-prompt-skill/skills"
+    }
+  ]
+}
+```
+
+或者使用软链接方式挂载：
+
+```bash
+mkdir -p ~/.gemini/config/skills
+ln -s ~/AIGC/seedance-prompt-skill/skills/seedance-prompt ~/.gemini/config/skills/seedance-prompt
+```
+
+## 初始化 Git 并推送到 GitHub
+
+```bash
+cd ~/AIGC/seedance-prompt-skill
+git init
+git add .
+git commit -m "feat: init seedance-prompt skill"
+```
+
+使用 GitHub CLI 创建并推送（公开仓库可用 `--public`，私有仓库改用 `--private`）：
+
+```bash
+gh repo create seedance-prompt-skill --private --source=. --remote=origin --push
+```
+
+或在 GitHub 网页端新建空仓库后执行：
+
+```bash
+git branch -M main
+git remote add origin https://github.com/<你的用户名>/seedance-prompt-skill.git
+git push -u origin main
+```
+
+## 日常版本管理与迭代建议
+
+- `feat:` 新增题材模板或适配 Seedance 新特性
+- `fix:` 根据“废片”向 `references/pitfalls.md` 补充防崩坏约束或修正触发描述
+- `docs:` 补充高出片率案例或完善使用说明
+- 稳定节点使用 `git tag -a v1.0.0 -m "..."` 打标签，便于对比与回滚
