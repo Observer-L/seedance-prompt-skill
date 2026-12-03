@@ -4,8 +4,9 @@ description: >-
   Generate, refine, and break down video generation prompts tailored for
   ByteDance Seedance (即梦). Use when the user asks to write or optimize
   Seedance video prompts, text-to-video (文生视频), image-to-video (图生视频),
-  first/last-frame transitions (首尾帧), multi-modal @-reference prompts
-  (@图片/@视频/@音频), or multi-shot video storyboards (多镜头分镜脚本).
+  first/last-frame transitions (首尾帧), first-person POV (第一人称视角),
+  multi-modal @-reference prompts (@图片/@视频/@音频), or multi-shot video
+  storyboards (多镜头分镜脚本).
 ---
 
 # Seedance Video Prompt Generator
@@ -30,6 +31,7 @@ description: >-
   - 电商产品展示：[ecommerce.md](./examples/ecommerce.md)
   - 叙事短片与多镜头分镜：[narrative-short.md](./examples/narrative-short.md)
   - 运镜与动作复刻：[motion-transfer.md](./examples/motion-transfer.md)
+  - 第一人称视角（POV）：[pov.md](./examples/pov.md)
 
 ## 3. 提示词构建公式
 

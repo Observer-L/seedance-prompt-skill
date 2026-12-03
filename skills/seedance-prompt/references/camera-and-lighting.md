@@ -15,6 +15,7 @@
 | 全景 / 远景 | Wide shot / Long shot | 交代人物与环境关系、建筑空间、街道行走 |
 | 航拍 / 俯瞰 | Aerial shot / Bird's-eye view | 城市天际线、自然地貌、车队行进 |
 | 过肩镜头 | Over-the-shoulder (OTS) | 双人对望、人物看向远方或屏幕 |
+| 第一人称视角（POV） | First-person POV / Eye-level POV | 沉浸式体验、Vlog、开箱评测、探店、行走代入感（建议前景带入双手或道具锚点） |
 
 ---
 
@@ -32,6 +33,7 @@
 | 环绕运镜 | Slow Orbit / 360-degree arc | 围绕产品或静止站立人物缓慢旋转（建议控制在 45°–180° 内，减少背面崩坏） |
 | 升降镜头 | Crane up / Jib down | 开场升起揭示全景，或下降落位到主角身上 |
 | 希区柯克变焦 | Dolly Zoom | 主体大小不变、背景透视压缩拉伸，适合惊悚或情绪冲击（谨慎使用，动作务必减慢） |
+| 第一人称漫步推进 | POV Handheld Walk-forward | 模拟人眼自然行进与轻微呼吸起伏，避免剧烈颠簸或快速甩头 |
 
 > **运镜原则**：在 Seedance 中尽量加“缓慢（Slow）、平稳（Smooth）”等速度修饰词；避免同一镜头内写“先推再拉再快速环绕”。
 

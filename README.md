@@ -19,7 +19,8 @@ seedance-prompt-skill/
         ├── examples/                       # 按题材沉淀的高出片率范例
         │   ├── ecommerce.md                # 电商产品展示
         │   ├── narrative-short.md          # 叙事短片与多镜头分镜
-        │   └── motion-transfer.md          # 运镜与动作复刻
+        │   ├── motion-transfer.md          # 运镜与动作复刻
+        │   └── pov.md                      # 第一人称视角（POV）示例
         └── scripts/
             └── .gitkeep                    # 预留脚本目录（如分镜导出/API 对接）
 ```
