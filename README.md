@@ -15,7 +15,8 @@ seedance-prompt-skill/
     │   ├── references/                     # 按需加载的参考手册
     │   │   ├── camera-and-lighting.md      # 景别、运镜与光影色调速查
     │   │   ├── omni-reference.md           # @图片/@视频/@音频 全能参考与首尾帧写法
-    │   │   └── pitfalls.md                 # 防崩坏约束词、废片雷区与复盘表
+    │   │   ├── pitfalls.md                 # 防崩坏约束词、物理铁律与复盘表
+    │   │   └── storyboard-table.md         # 多人交互与多镜头空间站位连戏表
     │   ├── examples/                       # 按题材沉淀的高出片率范例
     │   │   ├── ecommerce.md                # 电商产品展示
     │   │   ├── narrative-short.md          # 叙事短片与多镜头分镜
