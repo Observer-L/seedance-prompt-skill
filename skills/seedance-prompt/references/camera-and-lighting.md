@@ -16,6 +16,7 @@
 | 航拍 / 俯瞰 | Aerial shot / Bird's-eye view | 城市天际线、自然地貌、车队行进 |
 | 过肩镜头 | Over-the-shoulder (OTS) | 双人对望、人物看向远方或屏幕 |
 | 第一人称视角（POV） | First-person POV / Eye-level POV | 沉浸式体验、Vlog、开箱评测、探店、行走代入感（建议前景带入双手或道具锚点） |
+| 第一人称自拍视角（Selfie POV） | First-person Selfie POV / Front-camera POV | Vlog 口播、旅行打卡、日常探店分享（用“手臂向镜头延伸出画”替代“手持手机”，防设备穿帮） |
 
 ---
 
