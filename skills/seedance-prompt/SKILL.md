@@ -32,6 +32,7 @@ description: >-
   - 叙事短片与多镜头分镜：[narrative-short.md](./examples/narrative-short.md)
   - 运镜与动作复刻：[motion-transfer.md](./examples/motion-transfer.md)
   - 第一人称视角（POV）：[pov.md](./examples/pov.md)
+- 需要深度光影设计、专业布光、色调情绪或动态光效时，协同调用 `seedance-lighting` Skill（[../seedance-lighting/SKILL.md](../seedance-lighting/SKILL.md)）
 
 ## 3. 提示词构建公式
 
