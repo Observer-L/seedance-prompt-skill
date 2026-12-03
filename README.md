@@ -10,19 +10,25 @@ seedance-prompt-skill/
 ├── plugin.json
 ├── README.md
 └── skills/
-    └── seedance-prompt/
-        ├── SKILL.md                        # 核心触发与工作流指令
-        ├── references/                     # 按需加载的参考手册
-        │   ├── camera-and-lighting.md      # 景别、运镜与光影色调词库
-        │   ├── omni-reference.md           # @图片/@视频/@音频 全能参考与首尾帧写法
-        │   └── pitfalls.md                 # 防崩坏约束词、废片雷区与复盘表
-        ├── examples/                       # 按题材沉淀的高出片率范例
-        │   ├── ecommerce.md                # 电商产品展示
-        │   ├── narrative-short.md          # 叙事短片与多镜头分镜
-        │   ├── motion-transfer.md          # 运镜与动作复刻
-        │   └── pov.md                      # 第一人称视角（POV）示例
-        └── scripts/
-            └── .gitkeep                    # 预留脚本目录（如分镜导出/API 对接）
+    ├── seedance-prompt/
+    │   ├── SKILL.md                        # 核心触发与工作流指令
+    │   ├── references/                     # 按需加载的参考手册
+    │   │   ├── camera-and-lighting.md      # 景别、运镜与光影色调速查
+    │   │   ├── omni-reference.md           # @图片/@视频/@音频 全能参考与首尾帧写法
+    │   │   └── pitfalls.md                 # 防崩坏约束词、废片雷区与复盘表
+    │   ├── examples/                       # 按题材沉淀的高出片率范例
+    │   │   ├── ecommerce.md                # 电商产品展示
+    │   │   ├── narrative-short.md          # 叙事短片与多镜头分镜
+    │   │   ├── motion-transfer.md          # 运镜与动作复刻
+    │   │   └── pov.md                      # 第一人称视角（POV）示例
+    │   └── scripts/
+    │       └── .gitkeep                    # 预留脚本目录（如分镜导出/API 对接）
+    └── seedance-lighting/                  # 独立可复用的全能通用光影 Skill
+        ├── SKILL.md                        # 光影设计五要素与工作流
+        └── references/
+            ├── natural-and-ambient.md      # 自然光时段与环境实用光
+            ├── cinematic-and-studio.md     # 电影人像布光与商业棚拍光
+            └── stylized-and-dynamics.md    # 风格化光影、色彩情绪与动态光效
 ```
 
 ## 本地挂载到 Antigravity
