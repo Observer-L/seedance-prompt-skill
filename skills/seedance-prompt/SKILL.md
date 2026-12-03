@@ -33,7 +33,6 @@ description: >-
 ## 2. 按需查阅参考资料与协同 Skill
 
 按当前任务类型按需加载对应手册（不要一次全量读取）：
-- 需要精准景别、运镜或基础光影词时，读取 [camera-and-lighting.md](./references/camera-and-lighting.md)
 - 涉及 `@图片` / `@视频` / `@音频`、首尾帧或局改/续写时，读取 [omni-reference.md](./references/omni-reference.md)
 - 检查模型物理铁律、防崩坏稳定词或高频雷区时，读取 [pitfalls.md](./references/pitfalls.md)
 - 涉及多人同框交互、防跳轴或 ≥2 镜头连续剧情时，先读取 [storyboard-table.md](./references/storyboard-table.md)
@@ -42,6 +41,7 @@ description: >-
   - 叙事短片与多镜头分镜：[narrative-short.md](./examples/narrative-short.md)
   - 运镜与动作复刻：[motion-transfer.md](./examples/motion-transfer.md)
 - **跨 Skill 协同**：
+  - 需要精确景别、机位角度、运镜路径（起点→终点）或焦段/景深/移焦参数时，协同调用 `seedance-camera` Skill（[../seedance-camera/SKILL.md](../seedance-camera/SKILL.md)）
   - 需要深度光影设计、专业布光、色调情绪或动态光效时，协同调用 `seedance-lighting` Skill（[../seedance-lighting/SKILL.md](../seedance-lighting/SKILL.md)）
   - 涉及第一人称视角（POV）、手持纪实跟拍、自拍视角（Selfie POV）或心理状态/点头摇头镜头交互时，协同调用 `seedance-pov` Skill（[../seedance-pov/SKILL.md](../seedance-pov/SKILL.md)）
 
