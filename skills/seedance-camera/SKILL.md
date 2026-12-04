@@ -26,7 +26,7 @@ description: >-
 
 - 需要精准**景别、机位角度、运镜方式及「起点→终点」示范**时，读取 [shots-and-movements.md](./references/shots-and-movements.md)
 - 需要**焦段透视、景深、移焦（Rack Focus）、胶片/变形宽银幕参数与防穿模法则**时，读取 [lens-and-optics.md](./references/lens-and-optics.md)
-- 涉及**第一人称视角（POV）、手持纪实跟拍、Selfie 自拍视角、情绪微颤或点头/摇头交互**时，读取 [pov-and-handheld.md](./references/pov-and-handheld.md) 并按需参考 7 套模板 [pov-templates.md](./examples/pov-templates.md)
+- 涉及**第一人称视角（POV）、模拟手持选项（手持摇晃/呼吸起伏/失衡抓拍/Motion Blur/Focus Drift）、Selfie 自拍视角、情绪微颤或点头/摇头交互**时，读取 [pov-and-handheld.md](./references/pov-and-handheld.md) 并按需参考 7 套模板 [pov-templates.md](./examples/pov-templates.md)
 - **跨 Skill 协同**：
   - 需要专业布光、色温对比、动态光效，或 POV 出入明暗大光比环境下的自动曝光过渡与纪实无人工补光规范时，协同调用 `seedance-lighting`（[../seedance-lighting/SKILL.md](../seedance-lighting/SKILL.md)）
 
