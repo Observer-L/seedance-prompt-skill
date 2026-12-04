@@ -13,9 +13,10 @@ seedance-prompt-skill/
     ├── seedance-prompt/
     │   ├── SKILL.md                        # 核心触发与工作流指令
     │   ├── references/                     # 按需加载的参考手册
-    │   │   ├── omni-reference.md           # @图片/@视频/@音频 全能参考与首尾帧写法
+    │   │   ├── omni-reference.md           # @图片/@视频/@音频 全能参考、编辑与续写指南
     │   │   ├── pitfalls.md                 # 防崩坏约束词、物理铁律与复盘表
-    │   │   └── storyboard-table.md         # 多人交互与多镜头空间站位连戏表
+    │   │   ├── storyboard-table.md         # 多人交互与多镜头空间站位连戏表
+    │   │   └── onboarding.md               # 使用引导、最小输入模板与学习示例（按需加载）
     │   ├── examples/                       # 按题材沉淀的高出片率范例
     │   │   ├── ecommerce.md                # 电商产品展示
     │   │   ├── narrative-short.md          # 叙事短片与多镜头分镜
