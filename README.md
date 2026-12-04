@@ -13,7 +13,6 @@ seedance-prompt-skill/
     ├── seedance-prompt/
     │   ├── SKILL.md                        # 核心触发与工作流指令
     │   ├── references/                     # 按需加载的参考手册
-    │   │   ├── camera-and-lighting.md      # 景别、运镜与光影色调速查
     │   │   ├── omni-reference.md           # @图片/@视频/@音频 全能参考与首尾帧写法
     │   │   ├── pitfalls.md                 # 防崩坏约束词、物理铁律与复盘表
     │   │   └── storyboard-table.md         # 多人交互与多镜头空间站位连戏表
@@ -23,6 +22,11 @@ seedance-prompt-skill/
     │   │   └── motion-transfer.md          # 运镜与动作复刻
     │   └── scripts/
     │       └── .gitkeep                    # 预留脚本目录（如分镜导出/API 对接）
+    ├── seedance-camera/                    # 独立可复用的运镜与摄影参数 Skill
+    │   ├── SKILL.md                        # 镜头五要素公式与光学参数工作流
+    │   └── references/
+    │       ├── shots-and-movements.md      # 景别、机位角度、运镜与起点→终点示范
+    │       └── lens-and-optics.md          # 焦段透视、景深、移焦与光学防崩坏法则
     ├── seedance-lighting/                  # 独立可复用的全能通用光影 Skill
     │   ├── SKILL.md                        # 光影设计五要素与工作流
     │   └── references/
