@@ -43,9 +43,8 @@ description: >-
   - 叙事短片与多镜头分镜：[narrative-short.md](./examples/narrative-short.md)
   - 运镜与动作复刻：[motion-transfer.md](./examples/motion-transfer.md)
 - **跨 Skill 协同**：
-  - 需要精确景别、机位角度、运镜路径（起点→终点）或焦段/景深/移焦参数时，协同调用 `seedance-camera` Skill（[../seedance-camera/SKILL.md](../seedance-camera/SKILL.md)）
+  - 需要精确景别、机位角度、运镜路径（起点→终点）、焦段景深，或涉及第一人称视角（POV）/手持纪实/自拍视角/情绪微颤与点头摇头交互时，协同调用 `seedance-camera` Skill（[../seedance-camera/SKILL.md](../seedance-camera/SKILL.md)）
   - 需要深度光影设计、专业布光、色调情绪或动态光效时，协同调用 `seedance-lighting` Skill（[../seedance-lighting/SKILL.md](../seedance-lighting/SKILL.md)）
-  - 涉及第一人称视角（POV）、手持纪实跟拍、自拍视角（Selfie POV）或心理状态/点头摇头镜头交互时，协同调用 `seedance-pov` Skill（[../seedance-pov/SKILL.md](../seedance-pov/SKILL.md)）
 
 ## 3. 导演七要素公式与时间结构
 

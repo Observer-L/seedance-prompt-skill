@@ -2,11 +2,13 @@
 name: seedance-camera
 description: >-
   Universal cinematography, camera movement, shot size, focal length, depth of
-  field, and camera parameter skill for Seedance 2.0 and other AI video/image
-  models. Use standalone or alongside seedance-prompt when the user asks to
-  design camera movements (运镜设计), specify shot sizes/angles (景别与机位角度),
+  field, and first-person POV camera skill for Seedance 2.0 and other AI
+  video/image models. Use standalone or alongside seedance-prompt when the user
+  asks to design camera movements (运镜设计), specify shot sizes/angles (景别与机位角度),
   write start-to-end camera paths (运镜起点到终点), choose focal lengths/DOF/rack
-  focus (焦段/景深/移焦), or define film/anamorphic camera aesthetics.
+  focus (焦段/景深/移焦), craft first-person POV, Selfie POV, handheld documentary
+  shots (第一人称视角/手持纪实/自拍视角), emotion-driven camera shake or nodding/shaking
+  head interactions (情绪微颤/点头摇头), or prevent visible cameras/phones.
 ---
 
 # Seedance Camera & Optics Skill
@@ -24,8 +26,8 @@ description: >-
 
 - 需要精准**景别、机位角度、运镜方式及「起点→终点」示范**时，读取 [shots-and-movements.md](./references/shots-and-movements.md)
 - 需要**焦段透视、景深、移焦（Rack Focus）、胶片/变形宽银幕参数与防穿模法则**时，读取 [lens-and-optics.md](./references/lens-and-optics.md)
+- 涉及**第一人称视角（POV）、手持纪实跟拍、Selfie 自拍视角、情绪微颤或点头/摇头交互**时，读取 [pov-and-handheld.md](./references/pov-and-handheld.md) 并按需参考 7 套模板 [pov-templates.md](./examples/pov-templates.md)
 - **跨 Skill 协同**：
-  - 涉及第一人称主观、Selfie POV 或情绪微颤/点头摇头交互时，协同调用 `seedance-pov`（[../seedance-pov/SKILL.md](../seedance-pov/SKILL.md)）
   - 需要专业布光、色温对比或动态光效时，协同调用 `seedance-lighting`（[../seedance-lighting/SKILL.md](../seedance-lighting/SKILL.md)）
 
 ## 3. 镜头语言构建五要素

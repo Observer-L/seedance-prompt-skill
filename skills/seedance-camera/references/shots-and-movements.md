@@ -16,8 +16,8 @@
 | 全景 / 远景 | Wide shot / Long shot | 交代人物与环境关系、建筑空间、街道行走 |
 | 航拍 / 俯瞰 | Aerial shot / Bird's-eye view | 城市天际线、自然地貌、车队行进 |
 | 过肩镜头 | Over-the-shoulder (OTS) | 双人对望、正反打对话、人物看向远方或屏幕 |
-| 第一人称视角（POV） | First-person POV / Eye-level POV | 沉浸式体验、开箱、行走代入感（深度写法见 `seedance-pov`） |
-| 第一人称自拍视角（Selfie POV） | First-person Selfie POV | Vlog 口播、打卡分享（用“手臂向镜头延伸出画”防设备穿帮，见 `seedance-pov`） |
+| 第一人称视角（POV） | First-person POV / Eye-level POV | 沉浸式体验、开箱、行走代入感（深度写法见 [pov-and-handheld.md](./pov-and-handheld.md)） |
+| 第一人称自拍视角（Selfie POV） | First-person Selfie POV | Vlog 口播、打卡分享（用“手臂向镜头延伸出画”防设备穿帮，见 [pov-and-handheld.md](./pov-and-handheld.md)） |
 
 ---
 
@@ -47,8 +47,8 @@
 | 环绕运镜 | Slow Orbit / Arc shot | 围绕产品或静止站立人物缓慢旋转（建议控制在 45°–180° 内，减少背面崩坏） |
 | 升降镜头 | Crane up / Jib down | 开场升起揭示全景，或下降落位到主角身上 |
 | 希区柯克变焦 | Dolly Zoom | 主体大小不变、背景透视压缩拉伸，适合惊悚或情绪冲击（谨慎使用，动作务必减慢） |
-| 第一人称漫步推进 | POV Handheld Walk-forward | 模拟人眼自然行进与轻微呼吸起伏（细节见 `seedance-pov`） |
-| 真实手持纪实跟拍 | Handheld Observational POV | 模拟观察者边走边拍，带自然呼吸感与轻微迟疑（细节见 `seedance-pov`） |
+| 第一人称漫步推进 | POV Handheld Walk-forward | 模拟人眼自然行进与轻微呼吸起伏（细节见 [pov-and-handheld.md](./pov-and-handheld.md)） |
+| 真实手持纪实跟拍 | Handheld Observational POV | 模拟观察者边走边拍，带自然呼吸感与轻微迟疑（细节见 [pov-and-handheld.md](./pov-and-handheld.md)） |
 
 ---
 

@@ -23,23 +23,20 @@ seedance-prompt-skill/
     │   │   └── motion-transfer.md          # 运镜与动作复刻
     │   └── scripts/
     │       └── .gitkeep                    # 预留脚本目录（如分镜导出/API 对接）
-    ├── seedance-camera/                    # 独立可复用的运镜与摄影参数 Skill
-    │   ├── SKILL.md                        # 镜头五要素公式与光学参数工作流
-    │   └── references/
-    │       ├── shots-and-movements.md      # 景别、机位角度、运镜与起点→终点示范
-    │       └── lens-and-optics.md          # 焦段透视、景深、移焦与光学防崩坏法则
-    ├── seedance-lighting/                  # 独立可复用的全能通用光影 Skill
-    │   ├── SKILL.md                        # 光影设计五要素与工作流
-    │   └── references/
-    │       ├── natural-and-ambient.md      # 自然光时段与环境实用光
-    │       ├── cinematic-and-studio.md     # 电影人像布光与商业棚拍光
-    │       └── stylized-and-dynamics.md    # 风格化光影、色彩情绪与动态光效
-    └── seedance-pov/                       # 独立可复用的第一人称视角（POV）Skill
-        ├── SKILL.md                        # POV 视角模式与 7 条核心要点
-        ├── references/
-        │   └── emotion-and-gestures.md     # 心理状态微颤与点头/摇头交互速查表
-        └── examples/
-            └── pov-templates.md            # 7 套 POV 实战模板（含手持纪实与自拍）
+    ├── seedance-camera/                    # 独立可复用的运镜、光学与 POV 摄影 Skill
+    │   ├── SKILL.md                        # 镜头五要素公式与协同工作流
+    │   ├── references/
+    │   │   ├── shots-and-movements.md      # 景别、机位角度、运镜与起点→终点示范
+    │   │   ├── lens-and-optics.md          # 焦段透视、景深、移焦与光学防崩坏法则
+    │   │   └── pov-and-handheld.md         # 第一人称 POV、手持纪实、自拍与情绪/交互速查
+    │   └── examples/
+    │       └── pov-templates.md            # 7 套 POV 实战模板（含手持纪实与自拍）
+    └── seedance-lighting/                  # 独立可复用的全能通用光影 Skill
+        ├── SKILL.md                        # 光影设计五要素与工作流
+        └── references/
+            ├── natural-and-ambient.md      # 自然光时段与环境实用光
+            ├── cinematic-and-studio.md     # 电影人像布光与商业棚拍光
+            └── stylized-and-dynamics.md    # 风格化光影、色彩情绪与动态光效
 ```
 
 ## 本地挂载到 Antigravity
