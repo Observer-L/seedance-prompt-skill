@@ -2,12 +2,13 @@
 name: seedance-lighting
 description: >-
   Universal lighting design, cinematography lighting setups, color mood,
-  dynamic exposure transitions (动态曝光过渡/暗到明/明到暗), and documentary
-  available-light rules (纪实禁人工灯光) for Seedance and other AI image/video
-  models. Use standalone when the user asks to design lighting schemes
-  (光影设计/布光方案), choose natural/studio/cinematic lighting, craft color
-  atmosphere (色调情绪), or add dynamic lighting/exposure effects; or invoke
-  alongside video/image prompt skills such as seedance-prompt.
+  dynamic exposure transitions (动态曝光过渡/暗到明/明到暗), lens flare and optical
+  glare (镜头眩光/逆光光斑), and documentary available-light rules (纪实禁人工灯光)
+  for Seedance and other AI image/video models. Use standalone when the user
+  asks to design lighting schemes (光影设计/布光方案), choose natural/studio/
+  cinematic lighting, craft color atmosphere (色调情绪), or add dynamic lighting/
+  exposure/lens-flare effects; or invoke alongside video/image prompt skills
+  such as seedance-prompt.
 ---
 
 # Seedance Lighting Design Library
@@ -26,7 +27,7 @@ description: >-
 根据目标风格按需读取对应参考文档（避免一次全量加载）：
 - 自然时段光、天气光、窗影、体积光与环境实用光：[natural-and-ambient.md](./references/natural-and-ambient.md)
 - 电影戏剧布光、人像经典光位、商业棚拍与产品材质反光：[cinematic-and-studio.md](./references/cinematic-and-studio.md)
-- 风格化霓虹/二次元光影、日式电影（岩井俊二/是枝裕和）、色彩情绪、动态曝光过渡与纪实反人工打光规范：[stylized-and-dynamics.md](./references/stylized-and-dynamics.md)
+- 风格化霓虹/二次元光影、日式电影（岩井俊二/是枝裕和）、色彩情绪、动态曝光过渡、镜头眩光/光斑与纪实反人工打光规范：[stylized-and-dynamics.md](./references/stylized-and-dynamics.md)
 
 ## 3. 光影提示词构建五要素
 
@@ -37,7 +38,7 @@ description: >-
 编写原则：
 1. **光质与方向具象化**：避免“光影很好看”，写清“柔和漫射自然窗光从左侧斜射入画”或“低角度黄金侧逆光勾勒发丝轮廓”。
 2. **主辅有序不打架**：单镜头保持 **1 个主光源动机 + 1 个点缀轮廓光/环境反光**，不要堆砌过多矛盾光源。
-3. **动态光影要缓而连贯**（视频专用）：如树影轻轻晃动、车灯平稳掠过面部、水面波光缓缓流转，避免高频率闪烁。
+3. **动态光影要缓而连贯**（视频专用）：如树影轻轻晃动、车灯平稳掠过面部、水面波光缓缓流转，以及镜头对准或扫过强光源时自然触发的眩光与光斑，避免高频率闪烁。
 4. **守住画质底线**：结尾按需加 `光影过渡自然，高光不过曝，阴影保留层次，色彩稳定无频闪`。
 5. **纪实风格严禁专业人工灯光**：在纪实、手持 POV、伪纪录片或生活写实风格中，仅依靠现场自然光或真实环境实用光（路灯/台灯/窗光），严禁无光源动机的棚拍面光、柔光箱或商业轮廓补光，允许真实的局部暗沉、轻微高光过曝与自动测光曝光过渡。
 
