@@ -27,7 +27,7 @@ description: >-
 根据目标风格按需读取对应参考文档（避免一次全量加载）：
 - 自然时段光、天气光、窗影、体积光与环境实用光：[natural-and-ambient.md](./references/natural-and-ambient.md)
 - 电影戏剧布光、人像经典光位、商业棚拍与产品材质反光：[cinematic-and-studio.md](./references/cinematic-and-studio.md)
-- 风格化霓虹/二次元光影、日式电影（岩井俊二/是枝裕和）、色彩情绪、动态曝光过渡、镜头眩光/光斑与纪实反人工打光规范：[stylized-and-dynamics.md](./references/stylized-and-dynamics.md)
+- 风格化霓虹/二次元光影、日式电影（岩井俊二/关于莉莉周的一切/是枝裕和）、色彩情绪、动态曝光过渡、镜头眩光/光斑与纪实反人工打光规范：[stylized-and-dynamics.md](./references/stylized-and-dynamics.md)
 
 ## 3. 光影提示词构建五要素
 
