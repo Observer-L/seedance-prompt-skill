@@ -47,6 +47,7 @@ description: >-
 - **跨 Skill 协同**：
   - 需要精确景别、机位角度、运镜路径（起点→终点）、焦段景深，或涉及第一人称视角（POV）/手持纪实/自拍视角/情绪微颤与点头摇头交互时，协同调用 `seedance-camera` Skill（[../seedance-camera/SKILL.md](../seedance-camera/SKILL.md)）
   - 需要深度光影设计、专业布光、色调情绪或动态光效时，协同调用 `seedance-lighting` Skill（[../seedance-lighting/SKILL.md](../seedance-lighting/SKILL.md)）
+  - 需要特定导演或影片美学（如《关于莉莉周的一切》、岩井俊二、是枝裕和、王家卫、新海诚、韦斯·安德森、维伦纽瓦、大卫·芬奇黑色悬疑）时，协同调用 `seedance-director-style` Skill（[../seedance-director-style/SKILL.md](../seedance-director-style/SKILL.md)）
 
 ## 3. 导演七要素公式与时间结构
 
