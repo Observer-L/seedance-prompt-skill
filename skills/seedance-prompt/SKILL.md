@@ -41,6 +41,7 @@ description: >-
 - 涉及多人同框交互、防跳轴或 ≥2 镜头连续剧情时，先读取 [storyboard-table.md](./references/storyboard-table.md)
 - 用户主动索要使用帮助、最小输入模板或示例时，读取 [onboarding.md](./references/onboarding.md)（普通出稿任务不加载）
 - 按题材参考成品结构：
+  - 端到端使用案例与用户输入范例：[usage-and-inputs.md](./examples/usage-and-inputs.md)
   - 电商产品展示：[ecommerce.md](./examples/ecommerce.md)
   - 叙事短片与多镜头分镜：[narrative-short.md](./examples/narrative-short.md)
   - 运镜与动作复刻：[motion-transfer.md](./examples/motion-transfer.md)
