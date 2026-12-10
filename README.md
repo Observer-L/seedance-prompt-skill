@@ -16,9 +16,8 @@ seedance-prompt-skill/
     │   │   ├── omni-reference.md           # @图片/@视频/@音频 全能参考、编辑与续写指南
     │   │   ├── pitfalls.md                 # 防崩坏约束词、物理铁律与复盘表
     │   │   ├── storyboard-table.md         # 多人交互与多镜头空间站位连戏表
-    │   │   └── onboarding.md               # 使用引导、最小输入模板与学习示例（按需加载）
+    │   │   └── onboarding.md               # 使用指南、3 套输入模板与 8 大实战案例（按需加载）
     │   ├── examples/                       # 按题材沉淀的高出片率范例
-    │   │   ├── usage-and-inputs.md         # 3 套用户输入模板 + 8 大实战使用案例大全
     │   │   ├── ecommerce.md                # 电商产品展示
     │   │   ├── narrative-short.md          # 叙事短片与多镜头分镜
     │   │   └── motion-transfer.md          # 运镜与动作复刻
@@ -46,7 +45,7 @@ seedance-prompt-skill/
 
 ## 快速上手：用户输入范例
 
-完整模板与 8 大「输入 → 结构化输出」实战案例见 [usage-and-inputs.md](./skills/seedance-prompt/examples/usage-and-inputs.md)。
+完整模板与 8 大「输入 → 结构化输出」实战案例见 [onboarding.md](./skills/seedance-prompt/references/onboarding.md)。
 
 ### 1. 标准 6 行输入模板（可直接复制填空）
 

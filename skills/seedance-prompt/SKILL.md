@@ -39,9 +39,8 @@ description: >-
 - 涉及 `@图片` / `@视频` / `@音频`、首尾帧或局改/续写时，读取 [omni-reference.md](./references/omni-reference.md)
 - 检查模型物理铁律、防崩坏稳定词、高频雷区，或将“高级/有质感/有氛围感”等模糊口语转译为视觉施工词时，读取 [pitfalls.md](./references/pitfalls.md)
 - 涉及多人同框交互、防跳轴或 ≥2 镜头连续剧情时，先读取 [storyboard-table.md](./references/storyboard-table.md)
-- 用户主动索要使用帮助、最小输入模板或示例时，读取 [onboarding.md](./references/onboarding.md)（普通出稿任务不加载）
+- 用户主动索要使用帮助、输入模板或端到端使用案例时，读取 [onboarding.md](./references/onboarding.md)（普通出稿任务不加载）
 - 按题材参考成品结构：
-  - 端到端使用案例与用户输入范例：[usage-and-inputs.md](./examples/usage-and-inputs.md)
   - 电商产品展示：[ecommerce.md](./examples/ecommerce.md)
   - 叙事短片与多镜头分镜：[narrative-short.md](./examples/narrative-short.md)
   - 运镜与动作复刻：[motion-transfer.md](./examples/motion-transfer.md)
