@@ -40,8 +40,7 @@ seedance-prompt-skill/
     └── seedance-director-style/            # 独立可复用的导演与电影美学 Skill
         ├── SKILL.md                        # 五维导演风格拆解与防串味规范
         └── references/
-            ├── east-asian-auteurs.md       # 东亚导演美学（莉莉周/岩井俊二/是枝裕和/王家卫/新海诚）
-            └── western-cinema-auteurs.md   # 欧美导演美学（韦斯·安德森/维伦纽瓦/大卫·芬奇）
+            └── director-styles.md          # 导演与电影美学风格库（莉莉周/岩井俊二/是枝裕和/王家卫/新海诚/韦斯·安德森/维伦纽瓦/大卫·芬奇）
 ```
 
 ## 本地挂载到 Antigravity

@@ -24,9 +24,8 @@ description: >-
 
 ## 2. 按需查阅风格手册与跨 Skill 协同
 
-按区域与题材按需加载对应手册（不要一次全量读取）：
-- **东亚导演与电影美学**（《关于莉莉周的一切》、岩井俊二青春逆光风、是枝裕和、王家卫、新海诚）：[east-asian-auteurs.md](./references/east-asian-auteurs.md)
-- **欧美导演与类型片美学**（韦斯·安德森对称童话、丹尼斯·维伦纽瓦巨物史诗、大卫·芬奇现代黑色悬疑）：[western-cinema-auteurs.md](./references/western-cinema-auteurs.md)
+按当前目标美学按需加载对应手册与协同 Skill：
+- **导演与电影美学风格库**（《关于莉莉周的一切》、岩井俊二青春逆光风、是枝裕和、王家卫、新海诚、韦斯·安德森、丹尼斯·维伦纽瓦、大卫·芬奇）：[director-styles.md](./references/director-styles.md)
 - **跨 Skill 协同**：
   - 生成完整分镜剧本、多模态 `@` 参考或检查物理铁律时，协同调用 `seedance-prompt`（[../seedance-prompt/SKILL.md](../seedance-prompt/SKILL.md)）
   - 需要把风格中的焦段、设备光学或手持微颤细化为运镜起点→终点时，协同调用 `seedance-camera`（[../seedance-camera/SKILL.md](../seedance-camera/SKILL.md)）

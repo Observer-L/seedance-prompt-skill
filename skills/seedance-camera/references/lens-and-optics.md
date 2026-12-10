@@ -59,7 +59,7 @@
 - **变形宽银幕（Anamorphic）**：`2.39:1 变形宽银幕电影质感，横向蓝色拉丝镜头眩光（Anamorphic flare），椭圆焦外散景`
 - **35mm 电影胶片**：`35mm 胶片摄影质感，细腻自然的胶片颗粒感，柔和的高光过渡与暗角`
 - **16mm 复古纪实**：`16mm 复古胶片质感，较明显的粗颗粒纹理与真实粗糙的手持年代感`
-- **千禧年早期高清数字电影（HDW-F900 质感）**：`2000 年代早期高清数字电影摄影机质感（HDW-F900 风格），画面清冽偏青、边缘微带柔和与轻度数码颗粒，强光处自然微泛白溢光（Highlight Bloom）`（完整《关于莉莉周的一切》构图与光影配方见 [east-asian-auteurs.md](../../seedance-director-style/references/east-asian-auteurs.md)）
+- **千禧年早期高清数字电影（HDW-F900 质感）**：`2000 年代早期高清数字电影摄影机质感（HDW-F900 风格），画面清冽偏青、边缘微带柔和与轻度数码颗粒，强光处自然微泛白溢光（Highlight Bloom）`（完整《关于莉莉周的一切》构图与光影配方见 [director-styles.md](../../seedance-director-style/references/director-styles.md)）
 
 ### 3. 画幅比例建议（Surface Aspect Ratio）
 - `16:9` / `2.39:1`：电影短片、叙事广告、风景大片、横屏 MV
