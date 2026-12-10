@@ -31,6 +31,7 @@ description: >-
 - 涉及**第一人称视角（POV）、模拟手持选项（手持摇晃/呼吸起伏/失衡抓拍/Motion Blur/Focus Drift）、Selfie 自拍视角、情绪微颤或点头/摇头交互**时，读取 [pov-and-handheld.md](./references/pov-and-handheld.md) 并按需参考 8 套模板 [pov-templates.md](./examples/pov-templates.md)
 - **跨 Skill 协同**：
   - 需要专业布光、色温对比、动态光效，或 POV 出入明暗大光比环境下的自动曝光过渡与纪实无人工补光规范时，协同调用 `seedance-lighting`（[../seedance-lighting/SKILL.md](../seedance-lighting/SKILL.md)）
+  - 需要匹配特定导演或影片的美学语法（如《关于莉莉周的一切》、王家卫、韦斯·安德森、维伦纽瓦等）时，协同调用 `seedance-director-style`（[../seedance-director-style/SKILL.md](../seedance-director-style/SKILL.md)）
 
 ## 3. 镜头语言构建五要素
 

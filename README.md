@@ -27,16 +27,21 @@ seedance-prompt-skill/
     │   ├── SKILL.md                        # 镜头五要素公式与协同工作流
     │   ├── references/
     │   │   ├── shots-and-movements.md      # 景别、机位角度、运镜与起点→终点示范
-    │   │   ├── lens-and-optics.md          # 焦段透视、景深、移焦与光学防崩坏法则
+    │   │   ├── lens-and-optics.md          # 拍摄设备预设、焦段透视、景深、移焦与防崩坏法则
     │   │   └── pov-and-handheld.md         # 第一人称 POV、手持纪实、自拍与情绪/交互速查
     │   └── examples/
-    │       └── pov-templates.md            # 7 套 POV 实战模板（含手持纪实与自拍）
-    └── seedance-lighting/                  # 独立可复用的全能通用光影 Skill
-        ├── SKILL.md                        # 光影设计五要素与工作流
+    │       └── pov-templates.md            # 8 套 POV 实战模板（含手持纪实、自拍与防克隆）
+    ├── seedance-lighting/                  # 独立可复用的全能通用光影 Skill
+    │   ├── SKILL.md                        # 光影设计五要素与工作流
+    │   └── references/
+    │       ├── natural-and-ambient.md      # 自然光时段与环境实用光
+    │       ├── cinematic-and-studio.md     # 电影人像布光与商业棚拍光
+    │       └── stylized-and-dynamics.md    # 风格化光影、曝光过渡、镜头眩光与纪实反人工打光
+    └── seedance-director-style/            # 独立可复用的导演与电影美学 Skill
+        ├── SKILL.md                        # 五维导演风格拆解与防串味规范
         └── references/
-            ├── natural-and-ambient.md      # 自然光时段与环境实用光
-            ├── cinematic-and-studio.md     # 电影人像布光与商业棚拍光
-            └── stylized-and-dynamics.md    # 风格化光影、色彩情绪与动态光效
+            ├── east-asian-auteurs.md       # 东亚导演美学（莉莉周/岩井俊二/是枝裕和/王家卫/新海诚）
+            └── western-cinema-auteurs.md   # 欧美导演美学（韦斯·安德森/维伦纽瓦/大卫·芬奇）
 ```
 
 ## 本地挂载到 Antigravity
